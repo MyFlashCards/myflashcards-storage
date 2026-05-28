@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Gym Vocabulary",
+    "emoji": "🏋️",
+    "cards": [
+      { "front": "Dumbbell",  "back": "A short weight bar held in one hand during exercise",       "audioText": "Dumbbell" },
+      { "front": "Barbell",   "back": "A long bar with weights at both ends",                       "audioText": "Barbell" },
+      { "front": "Rep",       "back": "Short for repetition — one complete exercise movement",      "audioText": "Rep" },
+      { "front": "Set",       "back": "A group of consecutive reps",                               "audioText": "Set" },
+      { "front": "Spotter",   "back": "A person who assists during a heavy lift for safety",        "audioText": "Spotter" },
+      { "front": "Squat",     "back": "An exercise where you lower your hips from standing",        "audioText": "Squat" },
+      { "front": "Deadlift",  "back": "Lifting a loaded barbell off the ground to hip level",       "audioText": "Deadlift" },
+      { "front": "Cool down", "back": "Light activity done after exercise to reduce heart rate",    "audioText": "Cool down" }
+    ]
+  },
+  {
+    "name": "Travel Phrases",
+    "emoji": "✈️",
+    "cards": [
+      { "front": "Layover",   "back": "A stop between flights, usually a few hours",               "audioText": "Layover" },
+      { "front": "Boarding",  "back": "The process of getting onto a plane",                        "audioText": "Boarding" },
+      { "front": "Carry-on",  "back": "Small luggage you take inside the cabin",                    "audioText": "Carry-on" },
+      { "front": "Check in",  "back": "To register your arrival at an airport or hotel",            "audioText": "Check in" }
+    ]
+  }
+]
