@@ -3,72 +3,45 @@
     "name": "Gym Vocabulary",
     "emoji": "🏋️",
     "cards": [
-      {
-        "front": "Dumbbell",
-        "back": "A short weight bar held in one hand during exercise",
-        "audioText": "Dumbbell"
-      },
-      {
-        "front": "Barbell",
-        "back": "A long bar with weights at both ends",
-        "audioText": "Barbell"
-      },
-      {
-        "front": "Rep",
-        "back": "Short for repetition — one complete exercise movement",
-        "audioText": "Rep"
-      },
-      {
-        "front": "Set",
-        "back": "A group of consecutive reps",
-        "audioText": "Set"
-      },
-      {
-        "front": "Spotter",
-        "back": "A person who assists during a heavy lift for safety",
-        "audioText": "Spotter"
-      },
-      {
-        "front": "Squat",
-        "back": "An exercise where you lower your hips from standing",
-        "audioText": "Squat"
-      },
-      {
-        "front": "Deadlift",
-        "back": "Lifting a loaded barbell off the ground to hip level",
-        "audioText": "Deadlift"
-      },
-      {
-        "front": "Cool down",
-        "back": "Light activity done after exercise to reduce heart rate",
-        "audioText": "Cool down"
-      }
+      { "front": "Dumbbell",  "back": "A short weight bar held in one hand during exercise",       "audioText": "Dumbbell" },
+      { "front": "Barbell",   "back": "A long bar with weights at both ends",                       "audioText": "Barbell" },
+      { "front": "Rep",       "back": "Short for repetition — one complete exercise movement",      "audioText": "Rep" },
+      { "front": "Set",       "back": "A group of consecutive reps",                               "audioText": "Set" },
+      { "front": "Spotter",   "back": "A person who assists during a heavy lift for safety",        "audioText": "Spotter" },
+      { "front": "Squat",     "back": "An exercise where you lower your hips from standing",        "audioText": "Squat" },
+      { "front": "Deadlift",  "back": "Lifting a loaded barbell off the ground to hip level",       "audioText": "Deadlift" },
+      { "front": "Cool down", "back": "Light activity done after exercise to reduce heart rate",    "audioText": "Cool down" }
     ]
   },
   {
     "name": "Travel Phrases",
     "emoji": "✈️",
     "cards": [
-      {
-        "front": "Layover",
-        "back": "A stop between flights, usually a few hours",
-        "audioText": "Layover"
-      },
-      {
-        "front": "Boarding",
-        "back": "The process of getting onto a plane",
-        "audioText": "Boarding"
-      },
-      {
-        "front": "Carry-on",
-        "back": "Small luggage you take inside the cabin",
-        "audioText": "Carry-on"
-      },
-      {
-        "front": "Check in",
-        "back": "To register your arrival at an airport or hotel",
-        "audioText": "Check in"
-      }
+      { "front": "Layover",   "back": "A stop between flights, usually a few hours",               "audioText": "Layover" },
+      { "front": "Boarding",  "back": "The process of getting onto a plane",                        "audioText": "Boarding" },
+      { "front": "Carry-on",  "back": "Small luggage you take inside the cabin",                    "audioText": "Carry-on" },
+      { "front": "Check in",  "back": "To register your arrival at an airport or hotel",            "audioText": "Check in" }
+    ]
+  },
+  {
+    "name": "Beauty & Makeup",
+    "emoji": "💄",
+    "cards": [
+      { "front": "I need to apply my foundation before anything else.",            "back": "Preciso passar o fundo de base antes de qualquer coisa.",                    "audioText": "I need to apply my foundation before anything else.",            "imageUrl": "https://source.unsplash.com/400x300/?foundation,makeup" },
+      { "front": "She used concealer to hide the dark circles under her eyes.",    "back": "Ela usou corretivo para esconder as olheiras.",                              "audioText": "She used concealer to hide the dark circles under her eyes.",    "imageUrl": "https://source.unsplash.com/400x300/?concealer,makeup" },
+      { "front": "A little blush on the cheeks makes you look more awake.",        "back": "Um pouco de blush nas bochechas te deixa com mais disposição.",             "audioText": "A little blush on the cheeks makes you look more awake.",        "imageUrl": "https://source.unsplash.com/400x300/?blush,makeup" },
+      { "front": "She added highlighter to her cheekbones for a glowy look.",      "back": "Ela aplicou iluminador nas maçãs do rosto para um efeito luminoso.",        "audioText": "She added highlighter to her cheekbones for a glowy look.",      "imageUrl": "https://source.unsplash.com/400x300/?highlighter,makeup" },
+      { "front": "She used a contour brush to define her jawline.",                "back": "Ela usou um pincel de contorno para definir a mandíbula.",                  "audioText": "She used a contour brush to define her jawline.",                "imageUrl": "https://source.unsplash.com/400x300/?contour,makeup,brush" },
+      { "front": "My mascara smudged because of the rain.",                        "back": "Minha máscara borrou por causa da chuva.",                                   "audioText": "My mascara smudged because of the rain.",                        "imageUrl": "https://source.unsplash.com/400x300/?mascara,eyelashes" },
+      { "front": "She drew a thin line of eyeliner along her lashes.",             "back": "Ela desenhou uma linha fina de delineador ao longo dos cílios.",            "audioText": "She drew a thin line of eyeliner along her lashes.",             "imageUrl": "https://source.unsplash.com/400x300/?eyeliner,eye,makeup" },
+      { "front": "She blended three shades of eyeshadow for a smoky effect.",      "back": "Ela misturou três tons de sombra para um efeito esfumado.",                 "audioText": "She blended three shades of eyeshadow for a smoky effect.",      "imageUrl": "https://source.unsplash.com/400x300/?eyeshadow,smoky,makeup" },
+      { "front": "Can you pass me the lip gloss? My lips feel dry.",               "back": "Você pode me passar o gloss? Meus lábios estão ressecados.",                "audioText": "Can you pass me the lip gloss? My lips feel dry.",               "imageUrl": "https://source.unsplash.com/400x300/?lipgloss,lips" },
+      { "front": "Setting spray helps your makeup last all day.",                  "back": "O spray fixador ajuda a maquiagem a durar o dia todo.",                     "audioText": "Setting spray helps your makeup last all day.",                  "imageUrl": "https://source.unsplash.com/400x300/?setting,spray,makeup" },
+      { "front": "Always apply primer before your foundation for better coverage.", "back": "Sempre aplique primer antes do fundo de base para uma cobertura melhor.", "audioText": "Always apply primer before your foundation for better coverage.", "imageUrl": "https://source.unsplash.com/400x300/?primer,skincare,makeup" },
+      { "front": "I prefer tinted moisturizer over heavy foundation.",             "back": "Prefiro hidratante com cor a um fundo de base pesado.",                     "audioText": "I prefer tinted moisturizer over heavy foundation.",             "imageUrl": "https://source.unsplash.com/400x300/?moisturizer,skincare" },
+      { "front": "BB cream is perfect for a natural, everyday look.",              "back": "O BB cream é perfeito para uma maquiagem natural do dia a dia.",            "audioText": "BB cream is perfect for a natural, everyday look.",              "imageUrl": "https://source.unsplash.com/400x300/?bb,cream,makeup" },
+      { "front": "She dusted bronzer across her forehead and nose.",               "back": "Ela aplicou bronzer na testa e no nariz.",                                   "audioText": "She dusted bronzer across her forehead and nose.",               "imageUrl": "https://source.unsplash.com/400x300/?bronzer,makeup" },
+      { "front": "Use brow gel to keep your eyebrows in shape all day.",           "back": "Use gel para sobrancelhas para mantê-las no lugar durante o dia.",          "audioText": "Use brow gel to keep your eyebrows in shape all day.",           "imageUrl": "https://source.unsplash.com/400x300/?eyebrow,brow,makeup" }
     ]
   }
 ]
