@@ -93,5 +93,23 @@
       { "front": "She peeled the potatoes before cutting them into chunks.", "back": "Ela descascou as batatas antes de cortá-las em pedaços.", "audioText": "She peeled the potatoes before cutting them into chunks.", "imageUrl": "https://images.unsplash.com/photo-1632334994199-cc2ba6538141?w=400&fit=crop" },
       { "front": "He folded the egg whites gently into the batter to keep it airy.", "back": "Ele incorporou as claras em neve delicadamente na massa para mantê-la aerada.", "audioText": "He folded the egg whites gently into the batter to keep it airy.", "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop" }
     ]
+  },
+  {
+    "name": "Kids: Cartoon Words",
+    "emoji": "🎉",
+    "cards": [
+      { "front": "Car", "back": "Carro", "audioText": "Car! Like Lightning McQueen! Vroom vroom!", "imageUrl": "https://images.unsplash.com/photo-1730461749675-03881da27a9a?w=400&fit=crop" },
+      { "front": "Jump", "back": "Pular", "audioText": "Jump! Like Spider-Man jumping between buildings!", "imageUrl": "https://images.unsplash.com/photo-1763448817116-3090581f4ff2?w=400&fit=crop" },
+      { "front": "Run", "back": "Correr", "audioText": "Run! Run fast, like Lightning McQueen!", "imageUrl": "https://images.unsplash.com/photo-1660554094797-9bf7be6a77c4?w=400&fit=crop" },
+      { "front": "Family", "back": "Família", "audioText": "Family! Like Peppa Pig's family!", "imageUrl": "https://images.unsplash.com/photo-1767519633455-19eed29292eb?w=400&fit=crop" },
+      { "front": "Home", "back": "Casa", "audioText": "Home! Peppa Pig loves her home!", "imageUrl": "https://images.unsplash.com/photo-1748228885250-49564b614db9?w=400&fit=crop" },
+      { "front": "Eat", "back": "Comer", "audioText": "Eat! Peppa Pig loves to eat!", "imageUrl": "https://images.unsplash.com/photo-1591645816481-f93e327cea1d?w=400&fit=crop" },
+      { "front": "Fly", "back": "Voar", "audioText": "Fly! Like Batman flying through the sky!", "imageUrl": "https://images.unsplash.com/photo-1602661287394-ccf02e1a0893?w=400&fit=crop" },
+      { "front": "Happy", "back": "Feliz", "audioText": "Happy! Peppa Pig is always happy!", "imageUrl": "https://images.unsplash.com/photo-1706307121034-81829ec35a0d?w=400&fit=crop" },
+      { "front": "Play", "back": "Brincar", "audioText": "Play! Let's play, like Peppa Pig!", "imageUrl": "https://images.unsplash.com/photo-1537655780520-1e392ead81f2?w=400&fit=crop" },
+      { "front": "Strong", "back": "Forte", "audioText": "Strong! Strong like the Hulk!", "imageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&fit=crop" },
+      { "front": "Stop", "back": "Parar", "audioText": "Stop! Spider-Man says stop!", "imageUrl": "https://images.unsplash.com/photo-1483193722442-5422d99849bc?w=400&fit=crop" },
+      { "front": "Fast", "back": "Rápido", "audioText": "Fast! Fast like Lightning McQueen!", "imageUrl": "https://images.unsplash.com/photo-1489710437720-ebb67ec84dd2?w=400&fit=crop" }
+    ]
   }
 ]
