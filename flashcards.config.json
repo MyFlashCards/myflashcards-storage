@@ -3,113 +3,1279 @@
     "name": "Gym Vocabulary",
     "emoji": "🏋️",
     "cards": [
-      { "front": "She grabbed a dumbbell from the rack and started doing bicep curls.", "back": "Ela pegou um halter da prateleira e começou a fazer rosca bíceps.", "audioText": "She grabbed a dumbbell from the rack and started doing bicep curls.", "imageUrl": "https://images.unsplash.com/photo-1704223523409-016ec3b5779f?w=400&fit=crop" },
-      { "front": "He loaded the barbell with 100 kilos before starting his workout.", "back": "Ele colocou 100 quilos na barra antes de começar o treino.", "audioText": "He loaded the barbell with 100 kilos before starting his workout.", "imageUrl": "https://images.unsplash.com/photo-1620188526357-ff08e03da266?w=400&fit=crop" },
-      { "front": "She completed 10 reps of each exercise without stopping.", "back": "Ela completou 10 repetições de cada exercício sem parar.", "audioText": "She completed 10 reps of each exercise without stopping.", "imageUrl": "https://images.unsplash.com/photo-1675026918756-3413844ea9e5?w=400&fit=crop" },
-      { "front": "He finished three sets of pull-ups before moving to the next station.", "back": "Ele terminou três séries de barra fixa antes de ir para a próxima estação.", "audioText": "He finished three sets of pull-ups before moving to the next station.", "imageUrl": "https://images.unsplash.com/photo-1652363722833-509b3aac287b?w=400&fit=crop" },
-      { "front": "The spotter stood behind him as he attempted a personal record.", "back": "O auxiliar ficou atrás dele enquanto ele tentava um recorde pessoal.", "audioText": "The spotter stood behind him as he attempted a personal record.", "imageUrl": "https://images.unsplash.com/photo-1652363722833-509b3aac287b?w=400&fit=crop" },
-      { "front": "She squatted with the barbell resting on her shoulders.", "back": "Ela agachou com a barra apoiada nos ombros.", "audioText": "She squatted with the barbell resting on her shoulders.", "imageUrl": "https://images.unsplash.com/photo-1675026918756-3413844ea9e5?w=400&fit=crop" },
-      { "front": "He performed five deadlifts with perfect form before adding more weight.", "back": "Ele fez cinco levantamentos terra com forma perfeita antes de adicionar mais peso.", "audioText": "He performed five deadlifts with perfect form before adding more weight.", "imageUrl": "https://images.unsplash.com/photo-1642267379398-c430d619019d?w=400&fit=crop" },
-      { "front": "After the run, they did a cool down with light stretching.", "back": "Após a corrida, eles fizeram um resfriamento com alongamentos leves.", "audioText": "After the run, they did a cool down with light stretching.", "imageUrl": "https://images.unsplash.com/photo-1652363722833-509b3aac287b?w=400&fit=crop" },
-      { "front": "He bench pressed 80 kilos during his chest day workout.", "back": "Ele fez supino com 80 quilos no dia de treino de peito.", "audioText": "He bench pressed 80 kilos during his chest day workout.", "imageUrl": "https://images.unsplash.com/photo-1690731033723-ad718c6e585a?w=400&fit=crop" },
-      { "front": "Always warm up for at least five minutes before lifting heavy.", "back": "Sempre aqueça por pelo menos cinco minutos antes de levantar peso.", "audioText": "Always warm up for at least five minutes before lifting heavy.", "imageUrl": "https://images.unsplash.com/photo-1653773869760-5b0f846231fb?w=400&fit=crop" },
-      { "front": "Her personal trainer helped her improve her squat form.", "back": "Seu personal trainer ajudou ela a melhorar a forma do agachamento.", "audioText": "Her personal trainer helped her improve her squat form.", "imageUrl": "https://images.unsplash.com/photo-1675026918756-3413844ea9e5?w=400&fit=crop" },
-      { "front": "He does 30 minutes of cardio before every strength training session.", "back": "Ele faz 30 minutos de cardio antes de cada sessão de musculação.", "audioText": "He does 30 minutes of cardio before every strength training session.", "imageUrl": "https://images.unsplash.com/photo-1642267379398-c430d619019d?w=400&fit=crop" },
-      { "front": "She did walking lunges across the entire gym floor.", "back": "Ela fez afundos caminhando por todo o chão da academia.", "audioText": "She did walking lunges across the entire gym floor.", "imageUrl": "https://images.unsplash.com/photo-1642267379398-c430d619019d?w=400&fit=crop" },
-      { "front": "He held a plank position for two full minutes without breaking form.", "back": "Ele segurou a posição de prancha por dois minutos inteiros sem perder a forma.", "audioText": "He held a plank position for two full minutes without breaking form.", "imageUrl": "https://images.unsplash.com/photo-1653773869760-5b0f846231fb?w=400&fit=crop" },
-      { "front": "She finally managed to do five pull-ups in a row.", "back": "Ela finalmente conseguiu fazer cinco barras fixas seguidas.", "audioText": "She finally managed to do five pull-ups in a row.", "imageUrl": "https://images.unsplash.com/photo-1704223523409-016ec3b5779f?w=400&fit=crop" }
+      {
+        "front": "She grabbed a dumbbell from the rack and started doing bicep curls.",
+        "back": "Ela pegou um halter da prateleira e começou a fazer rosca bíceps.",
+        "audioText": "She grabbed a dumbbell from the rack and started doing bicep curls.",
+        "imageUrl": "https://images.unsplash.com/photo-1704223523409-016ec3b5779f?w=400&fit=crop"
+      },
+      {
+        "front": "He loaded the barbell with 100 kilos before starting his workout.",
+        "back": "Ele colocou 100 quilos na barra antes de começar o treino.",
+        "audioText": "He loaded the barbell with 100 kilos before starting his workout.",
+        "imageUrl": "https://images.unsplash.com/photo-1620188526357-ff08e03da266?w=400&fit=crop"
+      },
+      {
+        "front": "She completed 10 reps of each exercise without stopping.",
+        "back": "Ela completou 10 repetições de cada exercício sem parar.",
+        "audioText": "She completed 10 reps of each exercise without stopping.",
+        "imageUrl": "https://images.unsplash.com/photo-1675026918756-3413844ea9e5?w=400&fit=crop"
+      },
+      {
+        "front": "He finished three sets of pull-ups before moving to the next station.",
+        "back": "Ele terminou três séries de barra fixa antes de ir para a próxima estação.",
+        "audioText": "He finished three sets of pull-ups before moving to the next station.",
+        "imageUrl": "https://images.unsplash.com/photo-1652363722833-509b3aac287b?w=400&fit=crop"
+      },
+      {
+        "front": "The spotter stood behind him as he attempted a personal record.",
+        "back": "O auxiliar ficou atrás dele enquanto ele tentava um recorde pessoal.",
+        "audioText": "The spotter stood behind him as he attempted a personal record.",
+        "imageUrl": "https://images.unsplash.com/photo-1652363722833-509b3aac287b?w=400&fit=crop"
+      },
+      {
+        "front": "She squatted with the barbell resting on her shoulders.",
+        "back": "Ela agachou com a barra apoiada nos ombros.",
+        "audioText": "She squatted with the barbell resting on her shoulders.",
+        "imageUrl": "https://images.unsplash.com/photo-1675026918756-3413844ea9e5?w=400&fit=crop"
+      },
+      {
+        "front": "He performed five deadlifts with perfect form before adding more weight.",
+        "back": "Ele fez cinco levantamentos terra com forma perfeita antes de adicionar mais peso.",
+        "audioText": "He performed five deadlifts with perfect form before adding more weight.",
+        "imageUrl": "https://images.unsplash.com/photo-1642267379398-c430d619019d?w=400&fit=crop"
+      },
+      {
+        "front": "After the run, they did a cool down with light stretching.",
+        "back": "Após a corrida, eles fizeram um resfriamento com alongamentos leves.",
+        "audioText": "After the run, they did a cool down with light stretching.",
+        "imageUrl": "https://images.unsplash.com/photo-1652363722833-509b3aac287b?w=400&fit=crop"
+      },
+      {
+        "front": "He bench pressed 80 kilos during his chest day workout.",
+        "back": "Ele fez supino com 80 quilos no dia de treino de peito.",
+        "audioText": "He bench pressed 80 kilos during his chest day workout.",
+        "imageUrl": "https://images.unsplash.com/photo-1690731033723-ad718c6e585a?w=400&fit=crop"
+      },
+      {
+        "front": "Always warm up for at least five minutes before lifting heavy.",
+        "back": "Sempre aqueça por pelo menos cinco minutos antes de levantar peso.",
+        "audioText": "Always warm up for at least five minutes before lifting heavy.",
+        "imageUrl": "https://images.unsplash.com/photo-1653773869760-5b0f846231fb?w=400&fit=crop"
+      },
+      {
+        "front": "Her personal trainer helped her improve her squat form.",
+        "back": "Seu personal trainer ajudou ela a melhorar a forma do agachamento.",
+        "audioText": "Her personal trainer helped her improve her squat form.",
+        "imageUrl": "https://images.unsplash.com/photo-1675026918756-3413844ea9e5?w=400&fit=crop"
+      },
+      {
+        "front": "He does 30 minutes of cardio before every strength training session.",
+        "back": "Ele faz 30 minutos de cardio antes de cada sessão de musculação.",
+        "audioText": "He does 30 minutes of cardio before every strength training session.",
+        "imageUrl": "https://images.unsplash.com/photo-1642267379398-c430d619019d?w=400&fit=crop"
+      },
+      {
+        "front": "She did walking lunges across the entire gym floor.",
+        "back": "Ela fez afundos caminhando por todo o chão da academia.",
+        "audioText": "She did walking lunges across the entire gym floor.",
+        "imageUrl": "https://images.unsplash.com/photo-1642267379398-c430d619019d?w=400&fit=crop"
+      },
+      {
+        "front": "He held a plank position for two full minutes without breaking form.",
+        "back": "Ele segurou a posição de prancha por dois minutos inteiros sem perder a forma.",
+        "audioText": "He held a plank position for two full minutes without breaking form.",
+        "imageUrl": "https://images.unsplash.com/photo-1653773869760-5b0f846231fb?w=400&fit=crop"
+      },
+      {
+        "front": "She finally managed to do five pull-ups in a row.",
+        "back": "Ela finalmente conseguiu fazer cinco barras fixas seguidas.",
+        "audioText": "She finally managed to do five pull-ups in a row.",
+        "imageUrl": "https://images.unsplash.com/photo-1704223523409-016ec3b5779f?w=400&fit=crop"
+      },
+      {
+        "front": "He increased the weight by five kilos every week to keep making progress.",
+        "back": "Ele aumentou o peso cinco quilos por semana para continuar evoluindo.",
+        "audioText": "He increased the weight by five kilos every week to keep making progress."
+      },
+      {
+        "front": "She tracked her macros every day to hit her protein goal.",
+        "back": "Ela rastreou seus macros todo dia para bater a meta de proteína.",
+        "audioText": "She tracked her macros every day to hit her protein goal."
+      },
+      {
+        "front": "He added drop sets at the end of each exercise to push past failure.",
+        "back": "Ele adicionou drop sets no fim de cada exercício para ir além da falha muscular.",
+        "audioText": "He added drop sets at the end of each exercise to push past failure."
+      },
+      {
+        "front": "She felt intense muscle soreness two days after the heavy leg session.",
+        "back": "Ela sentiu uma dor muscular intensa dois dias após a sessão pesada de perna.",
+        "audioText": "She felt intense muscle soreness two days after the heavy leg session."
+      },
+      {
+        "front": "He used a resistance band to activate his glutes before squatting.",
+        "back": "Ele usou um elástico para ativar os glúteos antes de agachar.",
+        "audioText": "He used a resistance band to activate his glutes before squatting."
+      },
+      {
+        "front": "She adjusted the seat of the cable machine before starting her row.",
+        "back": "Ela ajustou o assento da máquina de cabo antes de começar o remada.",
+        "audioText": "She adjusted the seat of the cable machine before starting her row."
+      },
+      {
+        "front": "He wore lifting straps so he could grip heavier weights without fatigue.",
+        "back": "Ele usou straps para conseguir segurar pesos mais pesados sem cansar a pegada.",
+        "audioText": "He wore lifting straps so he could grip heavier weights without fatigue."
+      },
+      {
+        "front": "She kept a training log to compare her lifts month by month.",
+        "back": "Ela mantinha um diário de treino para comparar seus levantamentos mês a mês.",
+        "audioText": "She kept a training log to compare her lifts month by month."
+      },
+      {
+        "front": "He shortened the rest period between sets to increase the intensity.",
+        "back": "Ele encurtou o descanso entre as séries para aumentar a intensidade.",
+        "audioText": "He shortened the rest period between sets to increase the intensity."
+      },
+      {
+        "front": "She did supersets to save time and keep her heart rate elevated.",
+        "back": "Ela fez supersets para economizar tempo e manter a frequência cardíaca elevada.",
+        "audioText": "She did supersets to save time and keep her heart rate elevated."
+      },
+      {
+        "front": "He focused on the mind-muscle connection during every rep.",
+        "back": "Ele focou na conexão mente-músculo durante cada repetição.",
+        "audioText": "He focused on the mind-muscle connection during every rep."
+      },
+      {
+        "front": "She drank a protein shake within 30 minutes after training.",
+        "back": "Ela tomou um shake de proteína em até 30 minutos após o treino.",
+        "audioText": "She drank a protein shake within 30 minutes after training."
+      },
+      {
+        "front": "He used a foam roller to release tension in his IT band.",
+        "back": "Ele usou um rolo de espuma para liberar a tensão na fáscia lateral da coxa.",
+        "audioText": "He used a foam roller to release tension in his IT band."
+      },
+      {
+        "front": "She did a pyramid set, increasing the weight with each set.",
+        "back": "Ela fez uma série em pirâmide, aumentando o peso a cada série.",
+        "audioText": "She did a pyramid set, increasing the weight with each set."
+      },
+      {
+        "front": "He struggled to maintain proper form once the weight got too heavy.",
+        "back": "Ele lutou para manter a forma correta quando o peso ficou pesado demais.",
+        "audioText": "He struggled to maintain proper form once the weight got too heavy."
+      },
+      {
+        "front": "She trained her weak points first when she had the most energy.",
+        "back": "Ela treinava seus pontos fracos primeiro quando tinha mais energia.",
+        "audioText": "She trained her weak points first when she had the most energy."
+      },
+      {
+        "front": "He did 20 minutes on the rowing machine to warm up his whole body.",
+        "back": "Ele fez 20 minutos na máquina de remo para aquecer o corpo todo.",
+        "audioText": "He did 20 minutes on the rowing machine to warm up his whole body."
+      },
+      {
+        "front": "She followed a progressive overload plan to break through her plateau.",
+        "back": "Ela seguiu um plano de sobrecarga progressiva para superar sua estagnação.",
+        "audioText": "She followed a progressive overload plan to break through her plateau."
+      },
+      {
+        "front": "He trained legs twice a week because they were his lagging body part.",
+        "back": "Ele treinava pernas duas vezes por semana porque era seu ponto fraco.",
+        "audioText": "He trained legs twice a week because they were his lagging body part."
+      },
+      {
+        "front": "She added cable flyes to isolate her chest at the end of the workout.",
+        "back": "Ela adicionou crucifixo no cabo para isolar o peito no fim do treino.",
+        "audioText": "She added cable flyes to isolate her chest at the end of the workout."
+      },
+      {
+        "front": "He took creatine every day to improve his strength and endurance.",
+        "back": "Ele tomava creatina todo dia para melhorar força e resistência.",
+        "audioText": "He took creatine every day to improve his strength and endurance."
+      },
+      {
+        "front": "She did hip thrusts with a heavy barbell to build her glutes.",
+        "back": "Ela fez elevação pélvica com barra pesada para desenvolver os glúteos.",
+        "audioText": "She did hip thrusts with a heavy barbell to build her glutes."
+      },
+      {
+        "front": "He wore a weightlifting belt only on his heaviest working sets.",
+        "back": "Ele usava o cinto de musculação apenas nas séries de trabalho mais pesadas.",
+        "audioText": "He wore a weightlifting belt only on his heaviest working sets."
+      },
+      {
+        "front": "She controlled the eccentric phase to maximize muscle damage.",
+        "back": "Ela controlou a fase excêntrica para maximizar o dano muscular.",
+        "audioText": "She controlled the eccentric phase to maximize muscle damage."
+      },
+      {
+        "front": "He hit a personal record on the squat after three months of training.",
+        "back": "Ele bateu um recorde pessoal no agachamento depois de três meses de treino.",
+        "audioText": "He hit a personal record on the squat after three months of training."
+      },
+      {
+        "front": "She used dumbbells for unilateral exercises to fix muscular imbalances.",
+        "back": "Ela usou halteres para exercícios unilaterais para corrigir desequilíbrios musculares.",
+        "audioText": "She used dumbbells for unilateral exercises to fix muscular imbalances."
+      },
+      {
+        "front": "He stretched his hip flexors every night because they were very tight.",
+        "back": "Ele alongava os flexores do quadril toda noite porque estavam muito tensos.",
+        "audioText": "He stretched his hip flexors every night because they were very tight."
+      },
+      {
+        "front": "She trained with a partner who pushed her to do one more rep.",
+        "back": "Ela treinou com uma parceira que a motivava a fazer mais uma repetição.",
+        "audioText": "She trained with a partner who pushed her to do one more rep."
+      },
+      {
+        "front": "He did hanging leg raises to strengthen his core and hip flexors.",
+        "back": "Ele fez elevação de pernas na barra para fortalecer o core e flexores do quadril.",
+        "audioText": "He did hanging leg raises to strengthen his core and hip flexors."
+      },
+      {
+        "front": "She switched to a split routine to focus on different muscle groups.",
+        "back": "Ela mudou para um treino dividido para focar em grupos musculares diferentes.",
+        "audioText": "She switched to a split routine to focus on different muscle groups."
+      },
+      {
+        "front": "He deloaded for a week to let his joints and tendons recover.",
+        "back": "Ele fez um deload por uma semana para deixar articulações e tendões se recuperarem.",
+        "audioText": "He deloaded for a week to let his joints and tendons recover."
+      },
+      {
+        "front": "She added incline dumbbell curls to hit the long head of her bicep.",
+        "back": "Ela adicionou rosca inclinada com halteres para trabalhar a cabeça longa do bíceps.",
+        "audioText": "She added incline dumbbell curls to hit the long head of her bicep."
+      },
+      {
+        "front": "He did face pulls every session to keep his shoulders healthy.",
+        "back": "Ele fez puxada facial em todo treino para manter os ombros saudáveis.",
+        "audioText": "He did face pulls every session to keep his shoulders healthy."
+      },
+      {
+        "front": "She tracked her body fat percentage monthly using calipers.",
+        "back": "Ela acompanhava seu percentual de gordura mensalmente usando adipômetro.",
+        "audioText": "She tracked her body fat percentage monthly using calipers."
+      },
+      {
+        "front": "He could feel the pump in his arms after the third bicep exercise.",
+        "back": "Ele conseguia sentir o pump nos braços depois do terceiro exercício de bíceps.",
+        "audioText": "He could feel the pump in his arms after the third bicep exercise."
+      },
+      {
+        "front": "She did box jumps and sprints to improve her explosive power.",
+        "back": "Ela fez saltos no box e sprints para melhorar seu poder explosivo.",
+        "audioText": "She did box jumps and sprints to improve her explosive power."
+      },
+      {
+        "front": "He increased his daily calorie intake during the bulking phase.",
+        "back": "Ele aumentou sua ingestão calórica diária durante a fase de ganho de massa.",
+        "audioText": "He increased his daily calorie intake during the bulking phase."
+      },
+      {
+        "front": "She did 100 pull-ups spread throughout the day as a challenge.",
+        "back": "Ela fez 100 barras fixas distribuídas ao longo do dia como desafio.",
+        "audioText": "She did 100 pull-ups spread throughout the day as a challenge."
+      },
+      {
+        "front": "He used pre-workout to boost his energy before an intense session.",
+        "back": "Ele usava pré-treino para aumentar sua energia antes de uma sessão intensa.",
+        "audioText": "He used pre-workout to boost his energy before an intense session."
+      },
+      {
+        "front": "She did lateral raises with light weights to build her shoulder cap.",
+        "back": "Ela fez elevação lateral com pesos leves para desenvolver o ombro.",
+        "audioText": "She did lateral raises with light weights to build her shoulder cap."
+      },
+      {
+        "front": "He cooled down with five minutes of slow walking on the treadmill.",
+        "back": "Ele desacelerou com cinco minutos de caminhada lenta na esteira.",
+        "audioText": "He cooled down with five minutes of slow walking on the treadmill."
+      },
+      {
+        "front": "She prioritized sleep because she knew recovery happened outside the gym.",
+        "back": "Ela priorizava o sono porque sabia que a recuperação acontecia fora da academia.",
+        "audioText": "She prioritized sleep because she knew recovery happened outside the gym."
+      },
+      {
+        "front": "He did seated calf raises after his leg workout to isolate the soleus.",
+        "back": "Ele fez elevação de panturrilha sentado após o treino de perna para isolar o sóleo.",
+        "audioText": "He did seated calf raises after his leg workout to isolate the soleus."
+      },
+      {
+        "front": "She mixed cardio and weights on the same day to maximize calorie burn.",
+        "back": "Ela misturou cardio e musculação no mesmo dia para maximizar o gasto calórico.",
+        "audioText": "She mixed cardio and weights on the same day to maximize calorie burn."
+      },
+      {
+        "front": "He adjusted his grip width to feel his lats more during lat pulldowns.",
+        "back": "Ele ajustou a largura da pegada para sentir mais o latíssimo nas puxadas.",
+        "audioText": "He adjusted his grip width to feel his lats more during lat pulldowns."
+      }
     ]
   },
   {
     "name": "Travel Phrases",
     "emoji": "✈️",
     "cards": [
-      { "front": "Our layover in Dubai was five hours, so we explored the airport.", "back": "Nossa escala em Dubai durou cinco horas, então exploramos o aeroporto.", "audioText": "Our layover in Dubai was five hours, so we explored the airport.", "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop" },
-      { "front": "Boarding started 30 minutes before the scheduled departure time.", "back": "O embarque começou 30 minutos antes do horário previsto de partida.", "audioText": "Boarding started 30 minutes before the scheduled departure time.", "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop" },
-      { "front": "She packed everything into her carry-on to avoid checking a bag.", "back": "Ela colocou tudo na bagagem de mão para não precisar despachar mala.", "audioText": "She packed everything into her carry-on to avoid checking a bag.", "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop" },
-      { "front": "We need to check in at least two hours before the flight.", "back": "Precisamos fazer o check-in pelo menos duas horas antes do voo.", "audioText": "We need to check in at least two hours before the flight.", "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop" },
-      { "front": "You must go through passport control before collecting your bags.", "back": "Você deve passar pelo controle de passaporte antes de retirar as malas.", "audioText": "You must go through passport control before collecting your bags.", "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop" },
-      { "front": "The departure gate was changed at the last minute.", "back": "O portão de embarque foi alterado em cima da hora.", "audioText": "The departure gate was changed at the last minute.", "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop" },
-      { "front": "She struggled to fit her bag into the overhead bin.", "back": "Ela teve dificuldade para colocar a bolsa no compartimento de bagagem acima.", "audioText": "She struggled to fit her bag into the overhead bin.", "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop" },
-      { "front": "He was exhausted from jet lag after flying across seven time zones.", "back": "Ele estava exausto com o jet lag depois de cruzar sete fusos horários.", "audioText": "He was exhausted from jet lag after flying across seven time zones.", "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop" },
-      { "front": "They declared all their items at customs before leaving the airport.", "back": "Eles declararam todos os itens na alfândega antes de sair do aeroporto.", "audioText": "They declared all their items at customs before leaving the airport.", "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop" },
-      { "front": "He always books an aisle seat so he can stretch his legs.", "back": "Ele sempre reserva o assento do corredor para poder esticar as pernas.", "audioText": "He always books an aisle seat so he can stretch his legs.", "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop" },
-      { "front": "They booked a round trip ticket and saved money on the fare.", "back": "Eles compraram passagem de ida e volta e economizaram na tarifa.", "audioText": "They booked a round trip ticket and saved money on the fare.", "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop" },
-      { "front": "The travel agent sent her a detailed itinerary for the whole trip.", "back": "O agente de viagens enviou um roteiro detalhado para toda a viagem.", "audioText": "The travel agent sent her a detailed itinerary for the whole trip.", "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop" },
-      { "front": "Check-out time at the hotel is 11 in the morning.", "back": "O horário de check-out no hotel é às 11 da manhã.", "audioText": "Check-out time at the hotel is 11 in the morning.", "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop" },
-      { "front": "Their connecting flight was delayed by two hours in Frankfurt.", "back": "O voo de conexão deles atrasou duas horas em Frankfurt.", "audioText": "Their connecting flight was delayed by two hours in Frankfurt.", "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop" },
-      { "front": "She put her liquids in a clear bag before going through security.", "back": "Ela colocou os líquidos em um saco transparente antes de passar pela segurança.", "audioText": "She put her liquids in a clear bag before going through security.", "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop" }
+      {
+        "front": "Our layover in Dubai was five hours, so we explored the airport.",
+        "back": "Nossa escala em Dubai durou cinco horas, então exploramos o aeroporto.",
+        "audioText": "Our layover in Dubai was five hours, so we explored the airport.",
+        "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop"
+      },
+      {
+        "front": "Boarding started 30 minutes before the scheduled departure time.",
+        "back": "O embarque começou 30 minutos antes do horário previsto de partida.",
+        "audioText": "Boarding started 30 minutes before the scheduled departure time.",
+        "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop"
+      },
+      {
+        "front": "She packed everything into her carry-on to avoid checking a bag.",
+        "back": "Ela colocou tudo na bagagem de mão para não precisar despachar mala.",
+        "audioText": "She packed everything into her carry-on to avoid checking a bag.",
+        "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop"
+      },
+      {
+        "front": "We need to check in at least two hours before the flight.",
+        "back": "Precisamos fazer o check-in pelo menos duas horas antes do voo.",
+        "audioText": "We need to check in at least two hours before the flight.",
+        "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop"
+      },
+      {
+        "front": "You must go through passport control before collecting your bags.",
+        "back": "Você deve passar pelo controle de passaporte antes de retirar as malas.",
+        "audioText": "You must go through passport control before collecting your bags.",
+        "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop"
+      },
+      {
+        "front": "The departure gate was changed at the last minute.",
+        "back": "O portão de embarque foi alterado em cima da hora.",
+        "audioText": "The departure gate was changed at the last minute.",
+        "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop"
+      },
+      {
+        "front": "She struggled to fit her bag into the overhead bin.",
+        "back": "Ela teve dificuldade para colocar a bolsa no compartimento de bagagem acima.",
+        "audioText": "She struggled to fit her bag into the overhead bin.",
+        "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop"
+      },
+      {
+        "front": "He was exhausted from jet lag after flying across seven time zones.",
+        "back": "Ele estava exausto com o jet lag depois de cruzar sete fusos horários.",
+        "audioText": "He was exhausted from jet lag after flying across seven time zones.",
+        "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop"
+      },
+      {
+        "front": "They declared all their items at customs before leaving the airport.",
+        "back": "Eles declararam todos os itens na alfândega antes de sair do aeroporto.",
+        "audioText": "They declared all their items at customs before leaving the airport.",
+        "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop"
+      },
+      {
+        "front": "He always books an aisle seat so he can stretch his legs.",
+        "back": "Ele sempre reserva o assento do corredor para poder esticar as pernas.",
+        "audioText": "He always books an aisle seat so he can stretch his legs.",
+        "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop"
+      },
+      {
+        "front": "They booked a round trip ticket and saved money on the fare.",
+        "back": "Eles compraram passagem de ida e volta e economizaram na tarifa.",
+        "audioText": "They booked a round trip ticket and saved money on the fare.",
+        "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop"
+      },
+      {
+        "front": "The travel agent sent her a detailed itinerary for the whole trip.",
+        "back": "O agente de viagens enviou um roteiro detalhado para toda a viagem.",
+        "audioText": "The travel agent sent her a detailed itinerary for the whole trip.",
+        "imageUrl": "https://images.unsplash.com/photo-1495548511040-c155ad62ad28?w=400&fit=crop"
+      },
+      {
+        "front": "Check-out time at the hotel is 11 in the morning.",
+        "back": "O horário de check-out no hotel é às 11 da manhã.",
+        "audioText": "Check-out time at the hotel is 11 in the morning.",
+        "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop"
+      },
+      {
+        "front": "Their connecting flight was delayed by two hours in Frankfurt.",
+        "back": "O voo de conexão deles atrasou duas horas em Frankfurt.",
+        "audioText": "Their connecting flight was delayed by two hours in Frankfurt.",
+        "imageUrl": "https://images.unsplash.com/photo-1771510446703-dee68be843e2?w=400&fit=crop"
+      },
+      {
+        "front": "She put her liquids in a clear bag before going through security.",
+        "back": "Ela colocou os líquidos em um saco transparente antes de passar pela segurança.",
+        "audioText": "She put her liquids in a clear bag before going through security.",
+        "imageUrl": "https://images.unsplash.com/photo-1673505705715-8deb093d39e8?w=400&fit=crop"
+      }
     ]
   },
   {
     "name": "Beauty & Makeup",
     "emoji": "💄",
     "cards": [
-      { "front": "I need to apply my foundation before anything else.", "back": "Preciso passar o fundo de base antes de qualquer coisa.", "audioText": "I need to apply my foundation before anything else.", "imageUrl": "https://images.unsplash.com/photo-1512207724313-a4e675ec79ab?w=400&fit=crop" },
-      { "front": "She used concealer to hide the dark circles under her eyes.", "back": "Ela usou corretivo para esconder as olheiras.", "audioText": "She used concealer to hide the dark circles under her eyes.", "imageUrl": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&fit=crop" },
-      { "front": "A little blush on the cheeks makes you look more awake.", "back": "Um pouco de blush nas bochechas te deixa com mais disposição.", "audioText": "A little blush on the cheeks makes you look more awake.", "imageUrl": "https://images.unsplash.com/photo-1512053524184-e9eb125cde9f?w=400&fit=crop" },
-      { "front": "She added highlighter to her cheekbones for a glowy look.", "back": "Ela aplicou iluminador nas maçãs do rosto para um efeito luminoso.", "audioText": "She added highlighter to her cheekbones for a glowy look.", "imageUrl": "https://images.unsplash.com/photo-1512207700409-4e964d7cf0a4?w=400&fit=crop" },
-      { "front": "She used a contour brush to define her jawline.", "back": "Ela usou um pincel de contorno para definir a mandíbula.", "audioText": "She used a contour brush to define her jawline.", "imageUrl": "https://images.unsplash.com/photo-1518715982419-9015401820ce?w=400&fit=crop" },
-      { "front": "My mascara smudged because of the rain.", "back": "Minha máscara borrou por causa da chuva.", "audioText": "My mascara smudged because of the rain.", "imageUrl": "https://images.unsplash.com/photo-1767341609672-d422cbedfcdd?w=400&fit=crop" },
-      { "front": "She drew a thin line of eyeliner along her lashes.", "back": "Ela desenhou uma linha fina de delineador ao longo dos cílios.", "audioText": "She drew a thin line of eyeliner along her lashes.", "imageUrl": "https://images.unsplash.com/photo-1583241801076-37b30763b0ff?w=400&fit=crop" },
-      { "front": "She blended three shades of eyeshadow for a smoky effect.", "back": "Ela misturou três tons de sombra para um efeito esfumado.", "audioText": "She blended three shades of eyeshadow for a smoky effect.", "imageUrl": "https://images.unsplash.com/photo-1533562389935-457b1ae48a39?w=400&fit=crop" },
-      { "front": "Can you pass me the lip gloss? My lips feel dry.", "back": "Você pode me passar o gloss? Meus lábios estão ressecados.", "audioText": "Can you pass me the lip gloss? My lips feel dry.", "imageUrl": "https://images.unsplash.com/photo-1758605456769-7f3d0939f623?w=400&fit=crop" },
-      { "front": "Setting spray helps your makeup last all day.", "back": "O spray fixador ajuda a maquiagem a durar o dia todo.", "audioText": "Setting spray helps your makeup last all day.", "imageUrl": "https://images.unsplash.com/photo-1706067501076-b747fe8978aa?w=400&fit=crop" },
-      { "front": "Always apply primer before your foundation for better coverage.", "back": "Sempre aplique primer antes do fundo de base para uma cobertura melhor.", "audioText": "Always apply primer before your foundation for better coverage.", "imageUrl": "https://images.unsplash.com/photo-1512207841927-e233f469a877?w=400&fit=crop" },
-      { "front": "I prefer tinted moisturizer over heavy foundation.", "back": "Prefiro hidratante com cor a um fundo de base pesado.", "audioText": "I prefer tinted moisturizer over heavy foundation.", "imageUrl": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=400&fit=crop" },
-      { "front": "BB cream is perfect for a natural, everyday look.", "back": "O BB cream é perfeito para uma maquiagem natural do dia a dia.", "audioText": "BB cream is perfect for a natural, everyday look.", "imageUrl": "https://images.unsplash.com/photo-1512207724313-a4e675ec79ab?w=400&fit=crop" },
-      { "front": "She dusted bronzer across her forehead and nose.", "back": "Ela aplicou bronzer na testa e no nariz.", "audioText": "She dusted bronzer across her forehead and nose.", "imageUrl": "https://images.unsplash.com/photo-1518715982419-9015401820ce?w=400&fit=crop" },
-      { "front": "Use brow gel to keep your eyebrows in shape all day.", "back": "Use gel para sobrancelhas para mantê-las no lugar durante o dia.", "audioText": "Use brow gel to keep your eyebrows in shape all day.", "imageUrl": "https://images.unsplash.com/photo-1596704017254-9b121068fb31?w=400&fit=crop" },
-      { "front": "She moisturized her skin thoroughly before applying any makeup.", "back": "Ela hidratou bem a pele antes de aplicar qualquer maquiagem.", "audioText": "She moisturized her skin thoroughly before applying any makeup.", "imageUrl": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=400&fit=crop" },
-      { "front": "She used a beauty blender to blend the foundation seamlessly into her skin.", "back": "Ela usou um esponjinha para aplicar o fundo de base de forma uniforme na pele.", "audioText": "She used a beauty blender to blend the foundation seamlessly into her skin.", "imageUrl": "https://images.unsplash.com/photo-1512207724313-a4e675ec79ab?w=400&fit=crop" },
-      { "front": "Her cat-eye liner took three tries to get both sides even.", "back": "O delineado gatinho dela precisou de três tentativas para ficar igual dos dois lados.", "audioText": "Her cat-eye liner took three tries to get both sides even.", "imageUrl": "https://images.unsplash.com/photo-1583241801076-37b30763b0ff?w=400&fit=crop" },
-      { "front": "She used micellar water to remove all traces of makeup before bed.", "back": "Ela usou água micelar para remover todos os resíduos de maquiagem antes de dormir.", "audioText": "She used micellar water to remove all traces of makeup before bed.", "imageUrl": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&fit=crop" },
-      { "front": "The matte lipstick stayed on all night without any touch-ups.", "back": "O batom matte ficou a noite toda sem precisar retocar.", "audioText": "The matte lipstick stayed on all night without any touch-ups.", "imageUrl": "https://images.unsplash.com/photo-1758605456769-7f3d0939f623?w=400&fit=crop" },
-      { "front": "She always applies SPF moisturizer in the morning, even on cloudy days.", "back": "Ela sempre aplica hidratante com FPS de manhã, mesmo em dias nublados.", "audioText": "She always applies SPF moisturizer in the morning, even on cloudy days.", "imageUrl": "https://images.unsplash.com/photo-1512207841927-e233f469a877?w=400&fit=crop" },
-      { "front": "Use a lip liner before your lipstick to make the color last longer.", "back": "Use lápis de lábio antes do batom para durar mais.", "audioText": "Use a lip liner before your lipstick to make the color last longer.", "imageUrl": "https://images.unsplash.com/photo-1758605456769-7f3d0939f623?w=400&fit=crop" },
-      { "front": "She filled in her brows with a pencil to make them look fuller.", "back": "Ela preencheu as sobrancelhas com um lápis para deixá-las mais cheias.", "audioText": "She filled in her brows with a pencil to make them look fuller.", "imageUrl": "https://images.unsplash.com/photo-1596704017254-9b121068fb31?w=400&fit=crop" }
+      {
+        "front": "I need to apply my foundation before anything else.",
+        "back": "Preciso passar o fundo de base antes de qualquer coisa.",
+        "audioText": "I need to apply my foundation before anything else.",
+        "imageUrl": "https://images.unsplash.com/photo-1512207724313-a4e675ec79ab?w=400&fit=crop"
+      },
+      {
+        "front": "She used concealer to hide the dark circles under her eyes.",
+        "back": "Ela usou corretivo para esconder as olheiras.",
+        "audioText": "She used concealer to hide the dark circles under her eyes.",
+        "imageUrl": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&fit=crop"
+      },
+      {
+        "front": "A little blush on the cheeks makes you look more awake.",
+        "back": "Um pouco de blush nas bochechas te deixa com mais disposição.",
+        "audioText": "A little blush on the cheeks makes you look more awake.",
+        "imageUrl": "https://images.unsplash.com/photo-1512053524184-e9eb125cde9f?w=400&fit=crop"
+      },
+      {
+        "front": "She added highlighter to her cheekbones for a glowy look.",
+        "back": "Ela aplicou iluminador nas maçãs do rosto para um efeito luminoso.",
+        "audioText": "She added highlighter to her cheekbones for a glowy look.",
+        "imageUrl": "https://images.unsplash.com/photo-1512207700409-4e964d7cf0a4?w=400&fit=crop"
+      },
+      {
+        "front": "She used a contour brush to define her jawline.",
+        "back": "Ela usou um pincel de contorno para definir a mandíbula.",
+        "audioText": "She used a contour brush to define her jawline.",
+        "imageUrl": "https://images.unsplash.com/photo-1518715982419-9015401820ce?w=400&fit=crop"
+      },
+      {
+        "front": "My mascara smudged because of the rain.",
+        "back": "Minha máscara borrou por causa da chuva.",
+        "audioText": "My mascara smudged because of the rain.",
+        "imageUrl": "https://images.unsplash.com/photo-1767341609672-d422cbedfcdd?w=400&fit=crop"
+      },
+      {
+        "front": "She drew a thin line of eyeliner along her lashes.",
+        "back": "Ela desenhou uma linha fina de delineador ao longo dos cílios.",
+        "audioText": "She drew a thin line of eyeliner along her lashes.",
+        "imageUrl": "https://images.unsplash.com/photo-1583241801076-37b30763b0ff?w=400&fit=crop"
+      },
+      {
+        "front": "She blended three shades of eyeshadow for a smoky effect.",
+        "back": "Ela misturou três tons de sombra para um efeito esfumado.",
+        "audioText": "She blended three shades of eyeshadow for a smoky effect.",
+        "imageUrl": "https://images.unsplash.com/photo-1533562389935-457b1ae48a39?w=400&fit=crop"
+      },
+      {
+        "front": "Can you pass me the lip gloss? My lips feel dry.",
+        "back": "Você pode me passar o gloss? Meus lábios estão ressecados.",
+        "audioText": "Can you pass me the lip gloss? My lips feel dry.",
+        "imageUrl": "https://images.unsplash.com/photo-1758605456769-7f3d0939f623?w=400&fit=crop"
+      },
+      {
+        "front": "Setting spray helps your makeup last all day.",
+        "back": "O spray fixador ajuda a maquiagem a durar o dia todo.",
+        "audioText": "Setting spray helps your makeup last all day.",
+        "imageUrl": "https://images.unsplash.com/photo-1706067501076-b747fe8978aa?w=400&fit=crop"
+      },
+      {
+        "front": "Always apply primer before your foundation for better coverage.",
+        "back": "Sempre aplique primer antes do fundo de base para uma cobertura melhor.",
+        "audioText": "Always apply primer before your foundation for better coverage.",
+        "imageUrl": "https://images.unsplash.com/photo-1512207841927-e233f469a877?w=400&fit=crop"
+      },
+      {
+        "front": "I prefer tinted moisturizer over heavy foundation.",
+        "back": "Prefiro hidratante com cor a um fundo de base pesado.",
+        "audioText": "I prefer tinted moisturizer over heavy foundation.",
+        "imageUrl": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=400&fit=crop"
+      },
+      {
+        "front": "BB cream is perfect for a natural, everyday look.",
+        "back": "O BB cream é perfeito para uma maquiagem natural do dia a dia.",
+        "audioText": "BB cream is perfect for a natural, everyday look.",
+        "imageUrl": "https://images.unsplash.com/photo-1512207724313-a4e675ec79ab?w=400&fit=crop"
+      },
+      {
+        "front": "She dusted bronzer across her forehead and nose.",
+        "back": "Ela aplicou bronzer na testa e no nariz.",
+        "audioText": "She dusted bronzer across her forehead and nose.",
+        "imageUrl": "https://images.unsplash.com/photo-1518715982419-9015401820ce?w=400&fit=crop"
+      },
+      {
+        "front": "Use brow gel to keep your eyebrows in shape all day.",
+        "back": "Use gel para sobrancelhas para mantê-las no lugar durante o dia.",
+        "audioText": "Use brow gel to keep your eyebrows in shape all day.",
+        "imageUrl": "https://images.unsplash.com/photo-1596704017254-9b121068fb31?w=400&fit=crop"
+      },
+      {
+        "front": "She moisturized her skin thoroughly before applying any makeup.",
+        "back": "Ela hidratou bem a pele antes de aplicar qualquer maquiagem.",
+        "audioText": "She moisturized her skin thoroughly before applying any makeup.",
+        "imageUrl": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=400&fit=crop"
+      },
+      {
+        "front": "She used a beauty blender to blend the foundation seamlessly into her skin.",
+        "back": "Ela usou um esponjinha para aplicar o fundo de base de forma uniforme na pele.",
+        "audioText": "She used a beauty blender to blend the foundation seamlessly into her skin.",
+        "imageUrl": "https://images.unsplash.com/photo-1512207724313-a4e675ec79ab?w=400&fit=crop"
+      },
+      {
+        "front": "Her cat-eye liner took three tries to get both sides even.",
+        "back": "O delineado gatinho dela precisou de três tentativas para ficar igual dos dois lados.",
+        "audioText": "Her cat-eye liner took three tries to get both sides even.",
+        "imageUrl": "https://images.unsplash.com/photo-1583241801076-37b30763b0ff?w=400&fit=crop"
+      },
+      {
+        "front": "She used micellar water to remove all traces of makeup before bed.",
+        "back": "Ela usou água micelar para remover todos os resíduos de maquiagem antes de dormir.",
+        "audioText": "She used micellar water to remove all traces of makeup before bed.",
+        "imageUrl": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&fit=crop"
+      },
+      {
+        "front": "The matte lipstick stayed on all night without any touch-ups.",
+        "back": "O batom matte ficou a noite toda sem precisar retocar.",
+        "audioText": "The matte lipstick stayed on all night without any touch-ups.",
+        "imageUrl": "https://images.unsplash.com/photo-1758605456769-7f3d0939f623?w=400&fit=crop"
+      },
+      {
+        "front": "She always applies SPF moisturizer in the morning, even on cloudy days.",
+        "back": "Ela sempre aplica hidratante com FPS de manhã, mesmo em dias nublados.",
+        "audioText": "She always applies SPF moisturizer in the morning, even on cloudy days.",
+        "imageUrl": "https://images.unsplash.com/photo-1512207841927-e233f469a877?w=400&fit=crop"
+      },
+      {
+        "front": "Use a lip liner before your lipstick to make the color last longer.",
+        "back": "Use lápis de lábio antes do batom para durar mais.",
+        "audioText": "Use a lip liner before your lipstick to make the color last longer.",
+        "imageUrl": "https://images.unsplash.com/photo-1758605456769-7f3d0939f623?w=400&fit=crop"
+      },
+      {
+        "front": "She filled in her brows with a pencil to make them look fuller.",
+        "back": "Ela preencheu as sobrancelhas com um lápis para deixá-las mais cheias.",
+        "audioText": "She filled in her brows with a pencil to make them look fuller.",
+        "imageUrl": "https://images.unsplash.com/photo-1596704017254-9b121068fb31?w=400&fit=crop"
+      }
     ]
   },
   {
     "name": "Cooking & Kitchen",
     "emoji": "🍳",
     "cards": [
-      { "front": "She chopped the onions on the cutting board before frying them.", "back": "Ela picou as cebolas na tábua de corte antes de fritar.", "audioText": "She chopped the onions on the cutting board before frying them.", "imageUrl": "https://images.unsplash.com/photo-1632334994199-cc2ba6538141?w=400&fit=crop" },
-      { "front": "He boiled the pasta for ten minutes until it was al dente.", "back": "Ele cozinhou o macarrão por dez minutos até ficar al dente.", "audioText": "He boiled the pasta for ten minutes until it was al dente.", "imageUrl": "https://images.unsplash.com/photo-1566320239311-142f0a00b663?w=400&fit=crop" },
-      { "front": "She stirred the soup with a wooden spoon to keep it from sticking.", "back": "Ela mexeu a sopa com uma colher de pau para não grudar.", "audioText": "She stirred the soup with a wooden spoon to keep it from sticking.", "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop" },
-      { "front": "He preheated the oven to 180 degrees before putting the cake in.", "back": "Ele pré-aqueceu o forno a 180 graus antes de colocar o bolo.", "audioText": "He preheated the oven to 180 degrees before putting the cake in.", "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop" },
-      { "front": "She sautéed the garlic in olive oil until it turned golden.", "back": "Ela refogou o alho no azeite até dourar.", "audioText": "She sautéed the garlic in olive oil until it turned golden.", "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop" },
-      { "front": "He measured two cups of flour before mixing the dough.", "back": "Ele mediu duas xícaras de farinha antes de misturar a massa.", "audioText": "He measured two cups of flour before mixing the dough.", "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop" },
-      { "front": "She drained the pasta using a colander over the sink.", "back": "Ela escorreu o macarrão usando um escorredor sobre a pia.", "audioText": "She drained the pasta using a colander over the sink.", "imageUrl": "https://images.unsplash.com/photo-1566320239311-142f0a00b663?w=400&fit=crop" },
-      { "front": "He whisked the eggs until they were light and fluffy.", "back": "Ele bateu os ovos com o fouet até ficarem leves e fofos.", "audioText": "He whisked the eggs until they were light and fluffy.", "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop" },
-      { "front": "She marinated the chicken overnight in lemon juice and herbs.", "back": "Ela marinhou o frango durante a noite no suco de limão com ervas.", "audioText": "She marinated the chicken overnight in lemon juice and herbs.", "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop" },
-      { "front": "He sliced the vegetables thinly with a sharp knife.", "back": "Ele fatiou os legumes fininho com uma faca afiada.", "audioText": "He sliced the vegetables thinly with a sharp knife.", "imageUrl": "https://images.unsplash.com/photo-1632334994199-cc2ba6538141?w=400&fit=crop" },
-      { "front": "She grated the cheese directly onto the hot pasta.", "back": "Ela ralou o queijo direto no macarrão quente.", "audioText": "She grated the cheese directly onto the hot pasta.", "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop" },
-      { "front": "He seasoned the steak with salt, pepper, and garlic powder.", "back": "Ele temperou o bife com sal, pimenta e alho em pó.", "audioText": "He seasoned the steak with salt, pepper, and garlic powder.", "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop" },
-      { "front": "She simmered the tomato sauce on low heat for 20 minutes.", "back": "Ela cozinhou o molho de tomate em fogo baixo por 20 minutos.", "audioText": "She simmered the tomato sauce on low heat for 20 minutes.", "imageUrl": "https://images.unsplash.com/photo-1566320239311-142f0a00b663?w=400&fit=crop" },
-      { "front": "He minced the garlic finely before adding it to the pan.", "back": "Ele picou o alho bem fino antes de colocar na frigideira.", "audioText": "He minced the garlic finely before adding it to the pan.", "imageUrl": "https://images.unsplash.com/photo-1632334994199-cc2ba6538141?w=400&fit=crop" },
-      { "front": "She rinsed the rice three times before cooking it.", "back": "Ela lavou o arroz três vezes antes de cozinhar.", "audioText": "She rinsed the rice three times before cooking it.", "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop" },
-      { "front": "He set a timer so the cookies wouldn't burn in the oven.", "back": "Ele colocou o timer para os biscoitos não queimarem no forno.", "audioText": "He set a timer so the cookies wouldn't burn in the oven.", "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop" },
-      { "front": "She peeled the potatoes before cutting them into chunks.", "back": "Ela descascou as batatas antes de cortá-las em pedaços.", "audioText": "She peeled the potatoes before cutting them into chunks.", "imageUrl": "https://images.unsplash.com/photo-1632334994199-cc2ba6538141?w=400&fit=crop" },
-      { "front": "He folded the egg whites gently into the batter to keep it airy.", "back": "Ele incorporou as claras em neve delicadamente na massa para mantê-la aerada.", "audioText": "He folded the egg whites gently into the batter to keep it airy.", "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop" }
+      {
+        "front": "She chopped the onions on the cutting board before frying them.",
+        "back": "Ela picou as cebolas na tábua de corte antes de fritar.",
+        "audioText": "She chopped the onions on the cutting board before frying them.",
+        "imageUrl": "https://images.unsplash.com/photo-1632334994199-cc2ba6538141?w=400&fit=crop"
+      },
+      {
+        "front": "He boiled the pasta for ten minutes until it was al dente.",
+        "back": "Ele cozinhou o macarrão por dez minutos até ficar al dente.",
+        "audioText": "He boiled the pasta for ten minutes until it was al dente.",
+        "imageUrl": "https://images.unsplash.com/photo-1566320239311-142f0a00b663?w=400&fit=crop"
+      },
+      {
+        "front": "She stirred the soup with a wooden spoon to keep it from sticking.",
+        "back": "Ela mexeu a sopa com uma colher de pau para não grudar.",
+        "audioText": "She stirred the soup with a wooden spoon to keep it from sticking.",
+        "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop"
+      },
+      {
+        "front": "He preheated the oven to 180 degrees before putting the cake in.",
+        "back": "Ele pré-aqueceu o forno a 180 graus antes de colocar o bolo.",
+        "audioText": "He preheated the oven to 180 degrees before putting the cake in.",
+        "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop"
+      },
+      {
+        "front": "She sautéed the garlic in olive oil until it turned golden.",
+        "back": "Ela refogou o alho no azeite até dourar.",
+        "audioText": "She sautéed the garlic in olive oil until it turned golden.",
+        "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop"
+      },
+      {
+        "front": "He measured two cups of flour before mixing the dough.",
+        "back": "Ele mediu duas xícaras de farinha antes de misturar a massa.",
+        "audioText": "He measured two cups of flour before mixing the dough.",
+        "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop"
+      },
+      {
+        "front": "She drained the pasta using a colander over the sink.",
+        "back": "Ela escorreu o macarrão usando um escorredor sobre a pia.",
+        "audioText": "She drained the pasta using a colander over the sink.",
+        "imageUrl": "https://images.unsplash.com/photo-1566320239311-142f0a00b663?w=400&fit=crop"
+      },
+      {
+        "front": "He whisked the eggs until they were light and fluffy.",
+        "back": "Ele bateu os ovos com o fouet até ficarem leves e fofos.",
+        "audioText": "He whisked the eggs until they were light and fluffy.",
+        "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop"
+      },
+      {
+        "front": "She marinated the chicken overnight in lemon juice and herbs.",
+        "back": "Ela marinhou o frango durante a noite no suco de limão com ervas.",
+        "audioText": "She marinated the chicken overnight in lemon juice and herbs.",
+        "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop"
+      },
+      {
+        "front": "He sliced the vegetables thinly with a sharp knife.",
+        "back": "Ele fatiou os legumes fininho com uma faca afiada.",
+        "audioText": "He sliced the vegetables thinly with a sharp knife.",
+        "imageUrl": "https://images.unsplash.com/photo-1632334994199-cc2ba6538141?w=400&fit=crop"
+      },
+      {
+        "front": "She grated the cheese directly onto the hot pasta.",
+        "back": "Ela ralou o queijo direto no macarrão quente.",
+        "audioText": "She grated the cheese directly onto the hot pasta.",
+        "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop"
+      },
+      {
+        "front": "He seasoned the steak with salt, pepper, and garlic powder.",
+        "back": "Ele temperou o bife com sal, pimenta e alho em pó.",
+        "audioText": "He seasoned the steak with salt, pepper, and garlic powder.",
+        "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop"
+      },
+      {
+        "front": "She simmered the tomato sauce on low heat for 20 minutes.",
+        "back": "Ela cozinhou o molho de tomate em fogo baixo por 20 minutos.",
+        "audioText": "She simmered the tomato sauce on low heat for 20 minutes.",
+        "imageUrl": "https://images.unsplash.com/photo-1566320239311-142f0a00b663?w=400&fit=crop"
+      },
+      {
+        "front": "He minced the garlic finely before adding it to the pan.",
+        "back": "Ele picou o alho bem fino antes de colocar na frigideira.",
+        "audioText": "He minced the garlic finely before adding it to the pan.",
+        "imageUrl": "https://images.unsplash.com/photo-1632334994199-cc2ba6538141?w=400&fit=crop"
+      },
+      {
+        "front": "She rinsed the rice three times before cooking it.",
+        "back": "Ela lavou o arroz três vezes antes de cozinhar.",
+        "audioText": "She rinsed the rice three times before cooking it.",
+        "imageUrl": "https://images.unsplash.com/photo-1607123021911-6cc5e318284c?w=400&fit=crop"
+      },
+      {
+        "front": "He set a timer so the cookies wouldn't burn in the oven.",
+        "back": "Ele colocou o timer para os biscoitos não queimarem no forno.",
+        "audioText": "He set a timer so the cookies wouldn't burn in the oven.",
+        "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop"
+      },
+      {
+        "front": "She peeled the potatoes before cutting them into chunks.",
+        "back": "Ela descascou as batatas antes de cortá-las em pedaços.",
+        "audioText": "She peeled the potatoes before cutting them into chunks.",
+        "imageUrl": "https://images.unsplash.com/photo-1632334994199-cc2ba6538141?w=400&fit=crop"
+      },
+      {
+        "front": "He folded the egg whites gently into the batter to keep it airy.",
+        "back": "Ele incorporou as claras em neve delicadamente na massa para mantê-la aerada.",
+        "audioText": "He folded the egg whites gently into the batter to keep it airy.",
+        "imageUrl": "https://images.unsplash.com/photo-1690983321736-755af87b3f38?w=400&fit=crop"
+      },
+      {
+        "front": "She blanched the broccoli in boiling water before stir-frying it.",
+        "back": "Ela branqueou o brócolis em água fervente antes de refogar.",
+        "audioText": "She blanched the broccoli in boiling water before stir-frying it."
+      },
+      {
+        "front": "He deglazed the pan with wine to lift the caramelized bits off the bottom.",
+        "back": "Ele deglaceou a frigideira com vinho para soltar os pedaços caramelizados do fundo.",
+        "audioText": "He deglazed the pan with wine to lift the caramelized bits off the bottom."
+      },
+      {
+        "front": "She let the dough rest for an hour so the gluten could relax.",
+        "back": "Ela deixou a massa descansar por uma hora para o glúten relaxar.",
+        "audioText": "She let the dough rest for an hour so the gluten could relax."
+      },
+      {
+        "front": "He used a Dutch oven to slow-cook the beef stew for three hours.",
+        "back": "Ele usou uma panela de ferro para cozinhar lentamente o ensopado de boi por três horas.",
+        "audioText": "He used a Dutch oven to slow-cook the beef stew for three hours."
+      },
+      {
+        "front": "She checked if the bread was done by tapping the bottom and listening for a hollow sound.",
+        "back": "Ela verificou se o pão estava pronto batendo no fundo e ouvindo o som oco.",
+        "audioText": "She checked if the bread was done by tapping the bottom and listening for a hollow sound."
+      },
+      {
+        "front": "He julienned the carrots into thin matchstick-sized strips.",
+        "back": "Ele cortou as cenouras em tirinhas finas no estilo juliana.",
+        "audioText": "He julienned the carrots into thin matchstick-sized strips."
+      },
+      {
+        "front": "She caramelized the onions over low heat for 40 minutes until golden brown.",
+        "back": "Ela caramelizou as cebolas em fogo baixo por 40 minutos até ficarem douradas.",
+        "audioText": "She caramelized the onions over low heat for 40 minutes until golden brown."
+      },
+      {
+        "front": "He tempered the chocolate carefully so it would harden with a glossy finish.",
+        "back": "Ele temperou o chocolate com cuidado para que endurecesse com um acabamento brilhante.",
+        "audioText": "He tempered the chocolate carefully so it would harden with a glossy finish."
+      },
+      {
+        "front": "She poached the eggs in water with a splash of vinegar to keep them together.",
+        "back": "Ela escalfou os ovos em água com um fio de vinagre para mantê-los unidos.",
+        "audioText": "She poached the eggs in water with a splash of vinegar to keep them together."
+      },
+      {
+        "front": "He scored the fish skin before frying to prevent it from curling up.",
+        "back": "Ele fez cortes na pele do peixe antes de fritar para evitar que enrolasse.",
+        "audioText": "He scored the fish skin before frying to prevent it from curling up."
+      },
+      {
+        "front": "She whisked the vinaigrette vigorously until it emulsified.",
+        "back": "Ela bateu o molho vinagrette vigorosamente até emulsionar.",
+        "audioText": "She whisked the vinaigrette vigorously until it emulsified."
+      },
+      {
+        "front": "He reduced the stock by half to concentrate the flavor.",
+        "back": "Ele reduziu o caldo pela metade para concentrar o sabor.",
+        "audioText": "He reduced the stock by half to concentrate the flavor."
+      },
+      {
+        "front": "She toasted the spices in a dry pan before grinding them.",
+        "back": "Ela tostou as especiarias em uma frigideira seca antes de moer.",
+        "audioText": "She toasted the spices in a dry pan before grinding them."
+      },
+      {
+        "front": "He rested the meat for ten minutes before slicing to keep the juices inside.",
+        "back": "Ele deixou a carne descansar por dez minutos antes de fatiar para manter o suco.",
+        "audioText": "He rested the meat for ten minutes before slicing to keep the juices inside."
+      },
+      {
+        "front": "She used a bain-marie to melt the chocolate without burning it.",
+        "back": "Ela usou banho-maria para derreter o chocolate sem queimar.",
+        "audioText": "She used a bain-marie to melt the chocolate without burning it."
+      },
+      {
+        "front": "He skimmed the fat off the top of the soup with a ladle.",
+        "back": "Ele retirou a gordura da superfície da sopa com uma concha.",
+        "audioText": "He skimmed the fat off the top of the soup with a ladle."
+      },
+      {
+        "front": "She proofed the yeast in warm water before adding it to the dough.",
+        "back": "Ela ativou o fermento em água morna antes de adicionar à massa.",
+        "audioText": "She proofed the yeast in warm water before adding it to the dough."
+      },
+      {
+        "front": "He basted the turkey every 30 minutes to keep it moist.",
+        "back": "Ele regou o peru a cada 30 minutos para mantê-lo úmido.",
+        "audioText": "He basted the turkey every 30 minutes to keep it moist."
+      },
+      {
+        "front": "She folded the butter into the pastry dough to create flaky layers.",
+        "back": "Ela incorporou a manteiga na massa folhada para criar camadas crocantes.",
+        "audioText": "She folded the butter into the pastry dough to create flaky layers."
+      },
+      {
+        "front": "He scalded the milk before adding it to the custard base.",
+        "back": "Ele escaldou o leite antes de adicioná-lo à base do creme.",
+        "audioText": "He scalded the milk before adding it to the custard base."
+      },
+      {
+        "front": "She deep-fried the chicken at 175°C until golden and fully cooked.",
+        "back": "Ela fritou o frango em óleo profundo a 175°C até dourar e cozinhar por completo.",
+        "audioText": "She deep-fried the chicken at 175°C until golden and fully cooked."
+      },
+      {
+        "front": "He used a mandoline to slice the potatoes paper-thin.",
+        "back": "Ele usou um mandoline para fatiar as batatas bem finas.",
+        "audioText": "He used a mandoline to slice the potatoes paper-thin."
+      },
+      {
+        "front": "She pressed the tofu for an hour to remove excess moisture.",
+        "back": "Ela prensou o tofu por uma hora para remover o excesso de umidade.",
+        "audioText": "She pressed the tofu for an hour to remove excess moisture."
+      },
+      {
+        "front": "He finished the pasta in the pan with a splash of pasta water.",
+        "back": "Ele finalizou o macarrão na frigideira com um pouco da água do cozimento.",
+        "audioText": "He finished the pasta in the pan with a splash of pasta water."
+      },
+      {
+        "front": "She made a roux with equal parts butter and flour as a sauce base.",
+        "back": "Ela fez um roux com partes iguais de manteiga e farinha como base de molho.",
+        "audioText": "She made a roux with equal parts butter and flour as a sauce base."
+      },
+      {
+        "front": "He dried the mushrooms in the oven to intensify their flavor.",
+        "back": "Ele secou os cogumelos no forno para intensificar o sabor.",
+        "audioText": "He dried the mushrooms in the oven to intensify their flavor."
+      },
+      {
+        "front": "She charred the peppers over a flame and then peeled off the blackened skin.",
+        "back": "Ela queimou os pimentões na chama e depois retirou a pele enegrecida.",
+        "audioText": "She charred the peppers over a flame and then peeled off the blackened skin."
+      },
+      {
+        "front": "He used a meat thermometer to ensure the pork reached 70°C internally.",
+        "back": "Ele usou um termômetro de carne para garantir que o porco atingiu 70°C por dentro.",
+        "audioText": "He used a meat thermometer to ensure the pork reached 70°C internally."
+      },
+      {
+        "front": "She strained the sauce through a fine mesh sieve for a smooth texture.",
+        "back": "Ela coou o molho por uma peneira fina para uma textura lisa.",
+        "audioText": "She strained the sauce through a fine mesh sieve for a smooth texture."
+      },
+      {
+        "front": "He added a pinch of salt to the boiling water before cooking the pasta.",
+        "back": "Ele adicionou uma pitada de sal na água fervendo antes de cozinhar o macarrão.",
+        "audioText": "He added a pinch of salt to the boiling water before cooking the pasta."
+      },
+      {
+        "front": "She infused the cream with herbs by heating it gently and letting it steep.",
+        "back": "Ela infusionou o creme com ervas aquecendo levemente e deixando descansar.",
+        "audioText": "She infused the cream with herbs by heating it gently and letting it steep."
+      },
+      {
+        "front": "He kneaded the dough for ten minutes until it became smooth and elastic.",
+        "back": "Ele sovou a massa por dez minutos até ficar lisa e elástica.",
+        "audioText": "He kneaded the dough for ten minutes until it became smooth and elastic."
+      },
+      {
+        "front": "She patted the salmon dry before searing to get a crispy crust.",
+        "back": "Ela secou o salmão antes de grelhar para obter uma crosta crocante.",
+        "audioText": "She patted the salmon dry before searing to get a crispy crust."
+      },
+      {
+        "front": "He zested the lemon and stirred it into the butter for extra brightness.",
+        "back": "Ele raspou a casca do limão e misturou na manteiga para dar mais frescor.",
+        "audioText": "He zested the lemon and stirred it into the butter for extra brightness."
+      },
+      {
+        "front": "She soft-boiled the eggs for exactly six minutes and then put them in ice water.",
+        "back": "Ela cozinhou os ovos por exatamente seis minutos e depois colocou em água gelada.",
+        "audioText": "She soft-boiled the eggs for exactly six minutes and then put them in ice water."
+      },
+      {
+        "front": "He sautéed the garlic and shallots until fragrant before adding the tomatoes.",
+        "back": "Ele refogou o alho e a echalota até perfumar antes de adicionar os tomates.",
+        "audioText": "He sautéed the garlic and shallots until fragrant before adding the tomatoes."
+      },
+      {
+        "front": "She wrapped the fish in banana leaves before grilling to keep it moist.",
+        "back": "Ela embrulhou o peixe em folhas de banana antes de grelhar para manter a umidade.",
+        "audioText": "She wrapped the fish in banana leaves before grilling to keep it moist."
+      },
+      {
+        "front": "He clarified the butter by removing the milk solids after melting.",
+        "back": "Ele clarificou a manteiga removendo os sólidos do leite após derreter.",
+        "audioText": "He clarified the butter by removing the milk solids after melting."
+      },
+      {
+        "front": "She seasoned the dish at every stage, not just at the end.",
+        "back": "Ela temperou o prato em cada etapa, não apenas no final.",
+        "audioText": "She seasoned the dish at every stage, not just at the end."
+      },
+      {
+        "front": "He made a compound butter with herbs and rolled it into a log to refrigerate.",
+        "back": "Ele fez uma manteiga composta com ervas e enrolou em forma de cilindro para gelar.",
+        "audioText": "He made a compound butter with herbs and rolled it into a log to refrigerate."
+      },
+      {
+        "front": "She used a spider strainer to remove the pasta from the boiling water.",
+        "back": "Ela usou uma escumadeira aramada para remover o macarrão da água fervendo.",
+        "audioText": "She used a spider strainer to remove the pasta from the boiling water."
+      },
+      {
+        "front": "He torched the meringue on top of the pie to give it a golden finish.",
+        "back": "Ele flambeou o merengue em cima da torta para dar um acabamento dourado.",
+        "audioText": "He torched the meringue on top of the pie to give it a golden finish."
+      }
     ]
   },
   {
     "name": "Kids: Cartoon Words",
     "emoji": "🎉",
     "cards": [
-      { "front": "Car", "back": "Carro", "audioText": "Car! Like Lightning McQueen! Vroom vroom!", "imageUrl": "https://images.unsplash.com/photo-1730461749675-03881da27a9a?w=400&fit=crop" },
-      { "front": "Jump", "back": "Pular", "audioText": "Jump! Like Spider-Man jumping between buildings!", "imageUrl": "https://images.unsplash.com/photo-1763448817116-3090581f4ff2?w=400&fit=crop" },
-      { "front": "Run", "back": "Correr", "audioText": "Run! Run fast, like Lightning McQueen!", "imageUrl": "https://images.unsplash.com/photo-1660554094797-9bf7be6a77c4?w=400&fit=crop" },
-      { "front": "Family", "back": "Família", "audioText": "Family! Like Peppa Pig's family!", "imageUrl": "https://images.unsplash.com/photo-1767519633455-19eed29292eb?w=400&fit=crop" },
-      { "front": "Home", "back": "Casa", "audioText": "Home! Peppa Pig loves her home!", "imageUrl": "https://images.unsplash.com/photo-1748228885250-49564b614db9?w=400&fit=crop" },
-      { "front": "Eat", "back": "Comer", "audioText": "Eat! Peppa Pig loves to eat!", "imageUrl": "https://images.unsplash.com/photo-1591645816481-f93e327cea1d?w=400&fit=crop" },
-      { "front": "Fly", "back": "Voar", "audioText": "Fly! Like Batman flying through the sky!", "imageUrl": "https://images.unsplash.com/photo-1602661287394-ccf02e1a0893?w=400&fit=crop" },
-      { "front": "Happy", "back": "Feliz", "audioText": "Happy! Peppa Pig is always happy!", "imageUrl": "https://images.unsplash.com/photo-1706307121034-81829ec35a0d?w=400&fit=crop" },
-      { "front": "Play", "back": "Brincar", "audioText": "Play! Let's play, like Peppa Pig!", "imageUrl": "https://images.unsplash.com/photo-1537655780520-1e392ead81f2?w=400&fit=crop" },
-      { "front": "Strong", "back": "Forte", "audioText": "Strong! Strong like the Hulk!", "imageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&fit=crop" },
-      { "front": "Stop", "back": "Parar", "audioText": "Stop! Spider-Man says stop!", "imageUrl": "https://images.unsplash.com/photo-1483193722442-5422d99849bc?w=400&fit=crop" },
-      { "front": "Fast", "back": "Rápido", "audioText": "Fast! Fast like Lightning McQueen!", "imageUrl": "https://images.unsplash.com/photo-1489710437720-ebb67ec84dd2?w=400&fit=crop" }
+      {
+        "front": "Car",
+        "back": "Carro",
+        "audioText": "Car! Like Lightning McQueen! Vroom vroom!",
+        "imageUrl": "https://images.unsplash.com/photo-1730461749675-03881da27a9a?w=400&fit=crop"
+      },
+      {
+        "front": "Jump",
+        "back": "Pular",
+        "audioText": "Jump! Like Spider-Man jumping between buildings!",
+        "imageUrl": "https://images.unsplash.com/photo-1763448817116-3090581f4ff2?w=400&fit=crop"
+      },
+      {
+        "front": "Run",
+        "back": "Correr",
+        "audioText": "Run! Run fast, like Lightning McQueen!",
+        "imageUrl": "https://images.unsplash.com/photo-1660554094797-9bf7be6a77c4?w=400&fit=crop"
+      },
+      {
+        "front": "Family",
+        "back": "Família",
+        "audioText": "Family! Like Peppa Pig's family!",
+        "imageUrl": "https://images.unsplash.com/photo-1767519633455-19eed29292eb?w=400&fit=crop"
+      },
+      {
+        "front": "Home",
+        "back": "Casa",
+        "audioText": "Home! Peppa Pig loves her home!",
+        "imageUrl": "https://images.unsplash.com/photo-1748228885250-49564b614db9?w=400&fit=crop"
+      },
+      {
+        "front": "Eat",
+        "back": "Comer",
+        "audioText": "Eat! Peppa Pig loves to eat!",
+        "imageUrl": "https://images.unsplash.com/photo-1591645816481-f93e327cea1d?w=400&fit=crop"
+      },
+      {
+        "front": "Fly",
+        "back": "Voar",
+        "audioText": "Fly! Like Batman flying through the sky!",
+        "imageUrl": "https://images.unsplash.com/photo-1602661287394-ccf02e1a0893?w=400&fit=crop"
+      },
+      {
+        "front": "Happy",
+        "back": "Feliz",
+        "audioText": "Happy! Peppa Pig is always happy!",
+        "imageUrl": "https://images.unsplash.com/photo-1706307121034-81829ec35a0d?w=400&fit=crop"
+      },
+      {
+        "front": "Play",
+        "back": "Brincar",
+        "audioText": "Play! Let's play, like Peppa Pig!",
+        "imageUrl": "https://images.unsplash.com/photo-1537655780520-1e392ead81f2?w=400&fit=crop"
+      },
+      {
+        "front": "Strong",
+        "back": "Forte",
+        "audioText": "Strong! Strong like the Hulk!",
+        "imageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&fit=crop"
+      },
+      {
+        "front": "Stop",
+        "back": "Parar",
+        "audioText": "Stop! Spider-Man says stop!",
+        "imageUrl": "https://images.unsplash.com/photo-1483193722442-5422d99849bc?w=400&fit=crop"
+      },
+      {
+        "front": "Fast",
+        "back": "Rápido",
+        "audioText": "Fast! Fast like Lightning McQueen!",
+        "imageUrl": "https://images.unsplash.com/photo-1489710437720-ebb67ec84dd2?w=400&fit=crop"
+      }
+    ]
+  },
+  {
+    "name": "Work English",
+    "emoji": "💼",
+    "cards": [
+      {
+        "front": "I'd like to share my thoughts on this before we move forward.",
+        "back": "Gostaria de compartilhar minha opinião sobre isso antes de avançarmos.",
+        "audioText": "I'd like to share my thoughts on this before we move forward."
+      },
+      {
+        "front": "With all due respect, I see this differently.",
+        "back": "Com todo o respeito, vejo isso de forma diferente.",
+        "audioText": "With all due respect, I see this differently."
+      },
+      {
+        "front": "We're running behind schedule and need to reprioritize.",
+        "back": "Estamos atrasados e precisamos repriorizar.",
+        "audioText": "We're running behind schedule and need to reprioritize."
+      },
+      {
+        "front": "Could you walk me through your reasoning on that?",
+        "back": "Você poderia me explicar o seu raciocínio sobre isso?",
+        "audioText": "Could you walk me through your reasoning on that?"
+      },
+      {
+        "front": "I understand your point, but I have some concerns.",
+        "back": "Entendo seu ponto, mas tenho algumas preocupações.",
+        "audioText": "I understand your point, but I have some concerns."
+      },
+      {
+        "front": "The deadline is firm — we can't push it any further.",
+        "back": "O prazo é fixo — não dá para estender mais.",
+        "audioText": "The deadline is firm — we can't push it any further."
+      },
+      {
+        "front": "I'd push back on that. The data tells a different story.",
+        "back": "Discordo disso. Os dados contam uma história diferente.",
+        "audioText": "I'd push back on that. The data tells a different story."
+      },
+      {
+        "front": "Can we align on the scope before we commit to a timeline?",
+        "back": "Podemos alinhar o escopo antes de nos comprometer com um prazo?",
+        "audioText": "Can we align on the scope before we commit to a timeline?"
+      },
+      {
+        "front": "I'll need more time to deliver this with the quality we expect.",
+        "back": "Vou precisar de mais tempo para entregar isso com a qualidade que esperamos.",
+        "audioText": "I'll need more time to deliver this with the quality we expect."
+      },
+      {
+        "front": "Let's table this discussion for now and revisit it next week.",
+        "back": "Vamos pausar essa discussão por agora e retomar na próxima semana.",
+        "audioText": "Let's table this discussion for now and revisit it next week."
+      },
+      {
+        "front": "I'm not sure I follow. Could you clarify what you mean?",
+        "back": "Não tenho certeza se entendi. Você poderia esclarecer o que quis dizer?",
+        "audioText": "I'm not sure I follow. Could you clarify what you mean?"
+      },
+      {
+        "front": "We need to set a hard deadline or this will keep slipping.",
+        "back": "Precisamos definir um prazo firme ou isso vai continuar escorregando.",
+        "audioText": "We need to set a hard deadline or this will keep slipping."
+      },
+      {
+        "front": "That's a valid point, and I'd like to add to it.",
+        "back": "É um ponto válido, e gostaria de complementar.",
+        "audioText": "That's a valid point, and I'd like to add to it."
+      },
+      {
+        "front": "I think we're solving the wrong problem here.",
+        "back": "Acho que estamos resolvendo o problema errado aqui.",
+        "audioText": "I think we're solving the wrong problem here."
+      },
+      {
+        "front": "What are the blockers preventing us from hitting this deadline?",
+        "back": "Quais são os impedimentos que nos impedem de cumprir esse prazo?",
+        "audioText": "What are the blockers preventing us from hitting this deadline?"
+      },
+      {
+        "front": "I agree with the goal, but not with this approach.",
+        "back": "Concordo com o objetivo, mas não com essa abordagem.",
+        "audioText": "I agree with the goal, but not with this approach."
+      },
+      {
+        "front": "Can we get a status update by end of day tomorrow?",
+        "back": "Podemos ter uma atualização de status até o fim do dia de amanhã?",
+        "audioText": "Can we get a status update by end of day tomorrow?"
+      },
+      {
+        "front": "I'll take ownership of this and get back to you by Friday.",
+        "back": "Vou assumir isso e te retorno até sexta-feira.",
+        "audioText": "I'll take ownership of this and get back to you by Friday."
+      },
+      {
+        "front": "Let's make sure we're all on the same page before moving on.",
+        "back": "Vamos garantir que todos estão alinhados antes de avançar.",
+        "audioText": "Let's make sure we're all on the same page before moving on."
+      },
+      {
+        "front": "That's outside the scope of what we agreed on.",
+        "back": "Isso está fora do escopo do que combinamos.",
+        "audioText": "That's outside the scope of what we agreed on."
+      },
+      {
+        "front": "I respectfully disagree — here's my reasoning.",
+        "back": "Discordo respeitosamente — aqui está meu raciocínio.",
+        "audioText": "I respectfully disagree — here's my reasoning."
+      },
+      {
+        "front": "We're at risk of missing the launch date if we don't act now.",
+        "back": "Corremos risco de perder a data de lançamento se não agirmos agora.",
+        "audioText": "We're at risk of missing the launch date if we don't act now."
+      },
+      {
+        "front": "I'd like to flag a potential issue before it becomes a problem.",
+        "back": "Gostaria de sinalizar um possível problema antes que se torne um problema real.",
+        "audioText": "I'd like to flag a potential issue before it becomes a problem."
+      },
+      {
+        "front": "From my perspective, the bigger risk is on the technical side.",
+        "back": "Na minha perspectiva, o maior risco está no lado técnico.",
+        "audioText": "From my perspective, the bigger risk is on the technical side."
+      },
+      {
+        "front": "Could we move this to a smaller group to avoid losing time?",
+        "back": "Poderíamos levar isso para um grupo menor para não perder tempo?",
+        "audioText": "Could we move this to a smaller group to avoid losing time?"
+      },
+      {
+        "front": "What does success look like for this project?",
+        "back": "Como é o sucesso para esse projeto?",
+        "audioText": "What does success look like for this project?"
+      },
+      {
+        "front": "I think we're overcomplicating this. Let me suggest a simpler path.",
+        "back": "Acho que estamos complicando demais. Deixa eu sugerir um caminho mais simples.",
+        "audioText": "I think we're overcomplicating this. Let me suggest a simpler path."
+      },
+      {
+        "front": "Can you send me a quick recap of what we decided today?",
+        "back": "Você pode me mandar um resumo rápido do que decidimos hoje?",
+        "audioText": "Can you send me a quick recap of what we decided today?"
+      },
+      {
+        "front": "I want to make sure I'm not stepping on anyone's toes here.",
+        "back": "Quero garantir que não estou pisando nos calos de ninguém aqui.",
+        "audioText": "I want to make sure I'm not stepping on anyone's toes here."
+      },
+      {
+        "front": "Let's set a checkpoint at the halfway mark to see how we're tracking.",
+        "back": "Vamos definir um checkpoint na metade do caminho para ver como estamos.",
+        "audioText": "Let's set a checkpoint at the halfway mark to see how we're tracking."
+      },
+      {
+        "front": "This is a blocker for my team — we need this resolved by tomorrow.",
+        "back": "Isso é um bloqueio para o meu time — precisamos resolver até amanhã.",
+        "audioText": "This is a blocker for my team — we need this resolved by tomorrow."
+      },
+      {
+        "front": "I'm going to need you to push the delivery date to next sprint.",
+        "back": "Vou precisar que você mova a data de entrega para a próxima sprint.",
+        "audioText": "I'm going to need you to push the delivery date to next sprint."
+      },
+      {
+        "front": "Could you give me a rough estimate on how long this would take?",
+        "back": "Você pode me dar uma estimativa de quanto tempo isso levaria?",
+        "audioText": "Could you give me a rough estimate on how long this would take?"
+      },
+      {
+        "front": "I have bandwidth to take this on if no one else is available.",
+        "back": "Tenho disponibilidade para assumir isso se ninguém mais estiver disponível.",
+        "audioText": "I have bandwidth to take this on if no one else is available."
+      },
+      {
+        "front": "That approach has merit, but I'd like to explore alternatives first.",
+        "back": "Essa abordagem tem mérito, mas gostaria de explorar alternativas primeiro.",
+        "audioText": "That approach has merit, but I'd like to explore alternatives first."
+      },
+      {
+        "front": "Let's not lose sight of the original objective.",
+        "back": "Não vamos perder de vista o objetivo original.",
+        "audioText": "Let's not lose sight of the original objective."
+      },
+      {
+        "front": "I want to revisit the decision we made last week — I think we need to pivot.",
+        "back": "Quero revisar a decisão que tomamos semana passada — acho que precisamos mudar.",
+        "audioText": "I want to revisit the decision we made last week — I think we need to pivot."
+      },
+      {
+        "front": "Can we get the key stakeholders in the room for this conversation?",
+        "back": "Podemos trazer os principais stakeholders para essa conversa?",
+        "audioText": "Can we get the key stakeholders in the room for this conversation?"
+      },
+      {
+        "front": "I'm concerned this will impact the user experience negatively.",
+        "back": "Estou preocupado que isso impacte negativamente a experiência do usuário.",
+        "audioText": "I'm concerned this will impact the user experience negatively."
+      },
+      {
+        "front": "We should document this decision so we don't revisit it later.",
+        "back": "Devemos documentar essa decisão para não revisitarmos depois.",
+        "audioText": "We should document this decision so we don't revisit it later."
+      },
+      {
+        "front": "I'm fully aligned with the direction — let's execute.",
+        "back": "Estou totalmente alinhado com a direção — vamos executar.",
+        "audioText": "I'm fully aligned with the direction — let's execute."
+      },
+      {
+        "front": "Who is the decision maker on this? We need a single owner.",
+        "back": "Quem é o responsável pela decisão aqui? Precisamos de um único dono.",
+        "audioText": "Who is the decision maker on this? We need a single owner."
+      },
+      {
+        "front": "I want to raise a red flag on the timeline — it's too aggressive.",
+        "back": "Quero levantar uma bandeira vermelha sobre o prazo — é agressivo demais.",
+        "audioText": "I want to raise a red flag on the timeline — it's too aggressive."
+      },
+      {
+        "front": "Let's take this offline and schedule a dedicated call.",
+        "back": "Vamos tirar isso da reunião e agendar uma chamada dedicada.",
+        "audioText": "Let's take this offline and schedule a dedicated call."
+      },
+      {
+        "front": "I think we need to define what done means before we start.",
+        "back": "Acho que precisamos definir o que significa pronto antes de começar.",
+        "audioText": "I think we need to define what done means before we start."
+      },
+      {
+        "front": "Can you help me understand the reasoning behind this requirement?",
+        "back": "Você pode me ajudar a entender o raciocínio por trás desse requisito?",
+        "audioText": "Can you help me understand the reasoning behind this requirement?"
+      },
+      {
+        "front": "I'm going to push back on this timeline — it's not realistic.",
+        "back": "Vou contestar esse prazo — não é realista.",
+        "audioText": "I'm going to push back on this timeline — it's not realistic."
+      },
+      {
+        "front": "We should loop in the legal team before finalizing this.",
+        "back": "Devemos envolver o time jurídico antes de finalizar isso.",
+        "audioText": "We should loop in the legal team before finalizing this."
+      },
+      {
+        "front": "My recommendation is to deprioritize this and focus on the core problem.",
+        "back": "Minha recomendação é despriorizarmos isso e focarmos no problema central.",
+        "audioText": "My recommendation is to deprioritize this and focus on the core problem."
+      },
+      {
+        "front": "I'd like to hear from the team before we make a final call.",
+        "back": "Gostaria de ouvir o time antes de tomarmos uma decisão final.",
+        "audioText": "I'd like to hear from the team before we make a final call."
+      },
+      {
+        "front": "We're burning through budget faster than expected — we need to course-correct.",
+        "back": "Estamos gastando o budget mais rápido que o esperado — precisamos corrigir.",
+        "audioText": "We're burning through budget faster than expected — we need to course-correct."
+      },
+      {
+        "front": "Could you send me the latest version of the document before the meeting?",
+        "back": "Você pode me mandar a versão mais recente do documento antes da reunião?",
+        "audioText": "Could you send me the latest version of the document before the meeting?"
+      },
+      {
+        "front": "I think we should gather more data before committing to a direction.",
+        "back": "Acho que devemos coletar mais dados antes de nos comprometer com uma direção.",
+        "audioText": "I think we should gather more data before committing to a direction."
+      },
+      {
+        "front": "To be transparent, I have some reservations about this plan.",
+        "back": "Para ser transparente, tenho algumas reservas sobre esse plano.",
+        "audioText": "To be transparent, I have some reservations about this plan."
+      },
+      {
+        "front": "Can we agree on a clear definition of ownership here?",
+        "back": "Podemos concordar com uma definição clara de responsabilidade aqui?",
+        "audioText": "Can we agree on a clear definition of ownership here?"
+      },
+      {
+        "front": "I'll reach out to the other team and get back to you with an answer.",
+        "back": "Vou entrar em contato com o outro time e te retorno com uma resposta.",
+        "audioText": "I'll reach out to the other team and get back to you with an answer."
+      },
+      {
+        "front": "Let's make sure we have a contingency plan if this doesn't work out.",
+        "back": "Vamos garantir que temos um plano de contingência caso isso não funcione.",
+        "audioText": "Let's make sure we have a contingency plan if this doesn't work out."
+      },
+      {
+        "front": "I want to escalate this — we've been blocked for too long.",
+        "back": "Quero escalar isso — estamos bloqueados há tempo demais.",
+        "audioText": "I want to escalate this — we've been blocked for too long."
+      },
+      {
+        "front": "Could we revisit the acceptance criteria for this feature?",
+        "back": "Poderíamos revisitar os critérios de aceite dessa funcionalidade?",
+        "audioText": "Could we revisit the acceptance criteria for this feature?"
+      },
+      {
+        "front": "I think the root cause is further upstream — let's trace it back.",
+        "back": "Acho que a causa raiz está mais atrás — vamos rastrear.",
+        "audioText": "I think the root cause is further upstream — let's trace it back."
+      },
+      {
+        "front": "This is a good start, but there are a few things I'd like to refine.",
+        "back": "É um bom começo, mas há algumas coisas que gostaria de refinar.",
+        "audioText": "This is a good start, but there are a few things I'd like to refine."
+      },
+      {
+        "front": "We should set a realistic buffer into the schedule for unknowns.",
+        "back": "Devemos adicionar uma margem realista no cronograma para imprevistos.",
+        "audioText": "We should set a realistic buffer into the schedule for unknowns."
+      }
     ]
   }
 ]
